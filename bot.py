@@ -18,7 +18,7 @@ logger = logging.getLogger(__name__)
 
 # === EI JAYGA TE TOMAR GROUP ID BOSHAO ===
 # Example: -1001234567890 (always minus diye start)
-FORWARD_CHAT_ID = int(os.getenv("FORWARD_CHAT_ID", "-1001234567890"))
+FORWARD_CHAT_ID = int(os.getenv("FORWARD_CHAT_ID", " -1003344572076"))
 # =========================================
 
 
@@ -55,7 +55,7 @@ async def forward_to_group(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 async def main():
     # BOT TOKEN
-    token = os.getenv("BOT_TOKEN", "PASTE_YOUR_BOT_TOKEN_HERE")
+    token = os.getenv("BOT_TOKEN", "8454861751:AAHN7MC-5NsFB4fQ3eVcoTvrDKl-wmqWNsA")
 
     app = ApplicationBuilder().token(token).build()
 
